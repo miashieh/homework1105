@@ -1,0 +1,20 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(523,5): warning MSB8004: Intermediate 目錄結尾不是結尾斜線。這個建置執行個體將會加入此斜線，因為這樣才能正確評估 Intermediate 目錄。
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(524,5): warning MSB8004: Output 目錄結尾不是結尾斜線。這個建置執行個體將會加入此斜線，因為這樣才能正確評估 Output 目錄。
+  Main.c
+E:\台北科大\程式設計\homework1105\hw2_9\source\Main.c(20,30): warning C4474: 'scanf_s': 傳遞給格式字串的引數太多
+      E:\台北科大\程式設計\homework1105\hw2_9\source\Main.c(20,30):
+      預留位置及其參數需要 1 個 variadic 引數，但卻提供了 2 個
+  
+E:\台北科大\程式設計\homework1105\hw2_9\source\Main.c(31,43): warning C4474: 'scanf_s': 傳遞給格式字串的引數太多
+      E:\台北科大\程式設計\homework1105\hw2_9\source\Main.c(31,43):
+      預留位置及其參數需要 1 個 variadic 引數，但卻提供了 2 個
+  
+E:\台北科大\程式設計\homework1105\hw2_9\source\Main.c(39,42): warning C4474: 'scanf_s': 傳遞給格式字串的引數太多
+      E:\台北科大\程式設計\homework1105\hw2_9\source\Main.c(39,42):
+      預留位置及其參數需要 1 個 variadic 引數，但卻提供了 2 個
+  
+E:\台北科大\程式設計\homework1105\hw2_9\source\Main.c(41,43): warning C4474: 'scanf_s': 傳遞給格式字串的引數太多
+      E:\台北科大\程式設計\homework1105\hw2_9\source\Main.c(41,43):
+      預留位置及其參數需要 1 個 variadic 引數，但卻提供了 2 個
+  
+  hw2_9.vcxproj -> E:\台北科大\程式設計\homework1105\hw2_9\temp\debug\hw2_9.exe

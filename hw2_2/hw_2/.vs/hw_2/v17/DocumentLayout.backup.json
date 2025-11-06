@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u53F0\u5317\u79D1\u5927\\\u7A0B\u5F0F\u8A2D\u8A08\\homework1105\\hw2_2\\hw_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2834540-2CA9-4E8D-9E4A-513D0259286F}|hw_2\\hw_2.vcxproj|E:\\\u53F0\u5317\u79D1\u5927\\\u7A0B\u5F0F\u8A2D\u8A08\\homework1105\\hw2_2\\hw_2\\hw_2\\Main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2834540-2CA9-4E8D-9E4A-513D0259286F}|hw_2\\hw_2.vcxproj|solutionrelative:hw_2\\Main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "stdio.h",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
+              "ToolTip": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
+              "ViewState": "AgIAAEAEAAAAAAAAAAAIwEoEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-05T09:50:22.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.c",
+              "DocumentMoniker": "E:\\\u53F0\u5317\u79D1\u5927\\\u7A0B\u5F0F\u8A2D\u8A08\\homework1105\\hw2_2\\hw_2\\hw_2\\Main.c",
+              "RelativeDocumentMoniker": "hw_2\\Main.c",
+              "ToolTip": "E:\\\u53F0\u5317\u79D1\u5927\\\u7A0B\u5F0F\u8A2D\u8A08\\homework1105\\hw2_2\\hw_2\\hw_2\\Main.c*",
+              "RelativeToolTip": "hw_2\\Main.c*",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-05T09:36:29.836Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u53F0\u5317\u79D1\u5927\\\u7A0B\u5F0F\u8A2D\u8A08\\homework1105\\hw2_5\\hw_5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F721291-0B86-4459-A8B3-86A0941CA450}|hw_5\\hw_5.vcxproj|E:\\\u53F0\u5317\u79D1\u5927\\\u7A0B\u5F0F\u8A2D\u8A08\\homework1105\\hw2_5\\source\\Main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.c",
+              "DocumentMoniker": "E:\\\u53F0\u5317\u79D1\u5927\\\u7A0B\u5F0F\u8A2D\u8A08\\homework1105\\hw2_5\\source\\Main.c",
+              "RelativeDocumentMoniker": "..\\source\\Main.c",
+              "ToolTip": "E:\\\u53F0\u5317\u79D1\u5927\\\u7A0B\u5F0F\u8A2D\u8A08\\homework1105\\hw2_5\\source\\Main.c",
+              "RelativeToolTip": "..\\source\\Main.c",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-05T12:37:40.592Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
